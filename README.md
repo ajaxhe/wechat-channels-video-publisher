@@ -1,8 +1,8 @@
-# wechat-channels-draft
+# wechat-channels-video-publisher
 
-微信视频号创作者后台（`channels.weixin.qq.com`）自动上传与草稿保存 Agent Skill。
+微信视频号创作者后台（`channels.weixin.qq.com`）自动上传与草稿发布 Agent Skill。
 
-可作为 [wechat-channels-video](https://github.com/ajaxhe/wechat-channels-video) 短视频生产流水线的 **P5 收尾子技能**衔接运行，也可对任意已渲染好的视频单集目录（含 `out/video.mp4`、`out/cover.png`、`post.md`）独立调用。
+可作为 [wechat-channels-video-maker](https://github.com/ajaxhe/wechat-channels-video-maker) 短视频生产流水线的 **P5 收尾子技能**衔接运行，也可对任意已渲染好的视频单集目录（含 `out/video.mp4`、`out/cover.png`、`post.md`）独立调用。
 
 ## 核心特性
 
@@ -14,7 +14,7 @@
 ## 目录结构
 
 ```text
-wechat-channels-draft/
+wechat-channels-video-publisher/
 ├── SKILL.md                                # Agent 触发入口与四步执行流程
 ├── README.md                               # 项目说明与使用方法
 ├── references/
@@ -25,6 +25,6 @@ wechat-channels-draft/
 
 ## 快速调用
 
-1. 将本仓库放置或软链至 Agent 技能目录（如 `~/.gemini/config/skills/wechat-channels-draft` 或 `~/.agents/skills/wechat-channels-draft`）。
+1. 将本仓库放置或软链至 Agent 技能目录（如 `~/.gemini/config/skills/wechat-channels-video-publisher` 或 `~/.agents/skills/wechat-channels-video-publisher`）。
 2. 在对话中对已生成好的单集目录直接发出指令：
    > “把这个单集自动上传到微信视频号草稿箱”

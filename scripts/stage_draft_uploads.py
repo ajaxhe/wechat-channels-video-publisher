@@ -9,7 +9,7 @@ Why this script exists:
   Run (or re-run) this script right before invoking or resuming the browser subagent.
 
 Usage:
-  python3 ~/.gemini/config/skills/wechat-channels-draft/scripts/stage_draft_uploads.py \
+  python3 ~/.gemini/config/skills/wechat-channels-video-publisher/scripts/stage_draft_uploads.py \
     --episode-dir /path/to/episode \
     --artifact-dir /Users/.../.gemini/antigravity/brain/<conversation-id> \
     [--title-index 1]

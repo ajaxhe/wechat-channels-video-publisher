@@ -33,7 +33,7 @@
 ### Step 1：运行暂存与校验脚本
 在调用浏览器前，主代理先运行：
 ```bash
-python3 ~/.gemini/config/skills/wechat-channels-draft/scripts/stage_draft_uploads.py \
+python3 ~/.gemini/config/skills/wechat-channels-video-publisher/scripts/stage_draft_uploads.py \
   --episode-dir <单集工程目录> \
   --artifact-dir <当前会话 Artifact Directory Path> \
   --title-index <用户选定的短标题序号，默认 1>

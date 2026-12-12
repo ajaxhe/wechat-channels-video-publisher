@@ -1,5 +1,5 @@
 ---
-name: wechat-channels-draft
+name: wechat-channels-video-publisher
 description: >-
   微信视频号创作者后台（channels.weixin.qq.com）自动上传与草稿保存子技能。
   通过内置浏览器自动打开视频号发表动态页（未登录时引导用户微信扫码登录并在原标签页续传），
@@ -8,9 +8,9 @@ description: >-
   当用户提到「上传视频号草稿」「自动发布视频号草稿」「保存到视频号草稿箱」「把视频传到视频号后台」时调用。
 ---
 
-# 微信视频号自动上传与保存草稿技能（wechat-channels-draft）
+# 微信视频号自动上传与草稿发布助手（wechat-channels-video-publisher）
 
-本技能通过内置 `browser` 子代理操作**微信视频号助手后台**（`https://channels.weixin.qq.com/platform/post/create`），将本地生成的单集视频产物（`out/video.mp4`、`out/cover.png`、`post.md`）全自动填入后台表单并**安全保存为草稿**。既可作为 `wechat-channels-video` 流水线的 **P5 收尾子技能**衔接调用，也可针对任意已有单集目录独立运行。
+本技能通过内置 `browser` 子代理操作**微信视频号助手后台**（`https://channels.weixin.qq.com/platform/post/create`），将本地生成的单集视频产物（`out/video.mp4`、`out/cover.png`、`post.md`）全自动填入后台表单并**安全保存为草稿**。既可作为 `wechat-channels-video-maker` 流水线的 **P5 收尾子技能**衔接调用，也可针对任意已有单集目录独立运行。
 
 ---
 
@@ -20,7 +20,7 @@ description: >-
 2. **暂存上传文件并校验 ≤16 字短标题**：
    运行本技能自带的 [stage_draft_uploads.py](./scripts/stage_draft_uploads.py)，校验短标题 `≤ 16` 字符并将成片与 3:4 封面复制到当前会话的 `<Artifact Directory Path>/browser_sandbox/uploads/`：
    ```bash
-   python3 ~/.gemini/config/skills/wechat-channels-draft/scripts/stage_draft_uploads.py \
+   python3 ~/.gemini/config/skills/wechat-channels-video-publisher/scripts/stage_draft_uploads.py \
      --episode-dir <单集工程目录> \
      --artifact-dir <当前会话 Artifact Directory Path>
    ```
